@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vedic Astrology Reading — Vedic Full Chart Analysis - 2002</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --parchment: #f8f4ec; --parchment-deep: #f0eadb;
+  --brown: #5a4636; --brown-light: #7a6652; --brown-muted: #9c8b7a;
+  --gold: #b59540; --gold-soft: #d4c07a; --gold-line: #c9a94e;
+  --text: #3d352c; --text-light: #5a4e42; --text-muted: #8a7d70;
+  --border: #ddd3c2; --border-light: #e8e0d2;
+  --table-head-bg: #ede6d8; --table-stripe: #f4efe5;
+}
+@page { size: A4; margin: 22mm 20mm 24mm 20mm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+  font-size: 14px; line-height: 1.85; color: var(--text);
+  background: #e8e0d0;
+  max-width: 780px; margin: 0 auto; padding: 48px 56px;
+  background: var(--parchment);
+  box-shadow: 0 1px 30px rgba(74,55,40,0.1);
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+@media print {
+  body { background: var(--parchment); box-shadow: none; padding: 0; max-width: none; font-size: 10.5pt; }
+  .no-print { display: none; }
+  .section-header, thead th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  table { font-size: 8pt !important; }
+}
+
+.cover {
+  page-break-after: always; min-height: 100vh;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  position: relative; padding: 80px 20px 60px; text-align: center;
+}
+.cover-top {
+  color: var(--gold); font-family: 'Inter', sans-serif;
+  font-size: 10px; font-weight: 600;
+  letter-spacing: 4px; text-transform: uppercase; margin-bottom: 40px;
+}
+.cover h1 {
+  font-family: "Noto Serif SC", "Songti SC", serif;
+  font-size: 52px; font-weight: 700;
+  color: var(--brown); line-height: 1.3; margin-bottom: 6px;
+  border-bottom: none; padding-bottom: 0;
+}
+.cover .cover-accent {
+  font-family: "Noto Serif SC", serif;
+  font-size: 28px; font-weight: 400; color: var(--gold);
+  letter-spacing: 6px; margin-bottom: 12px;
+}
+.cover .cover-ornament {
+  width: 60px; height: 1px; background: var(--gold-line); margin: 28px auto;
+}
+.cover .subtitle {
+  font-size: 14px; color: var(--text-muted); font-weight: 400;
+  letter-spacing: 1px; margin-bottom: 0;
+}
+.cover-meta {
+  margin-top: auto; padding-top: 0; width: 100%; text-align: left;
+  border-top: 1px solid var(--border-light); padding-top: 24px;
+}
+.cover-meta-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 6px 40px;
+  font-size: 12px; color: var(--text-muted);
+}
+.cover-meta-grid div { display: flex; gap: 8px; align-items: baseline; padding: 4px 0; }
+.cover-meta-grid dt { font-weight: 500; color: var(--brown-muted); font-size: 11px; min-width: 55px; flex-shrink: 0; }
+.cover-meta-grid dd { margin: 0; color: var(--text-light); }
+
+.toc { page-break-after: always; padding: 40px 0; }
+.toc h2 {
+  font-family: "Noto Serif SC", serif; font-size: 22px; color: var(--brown);
+  margin-bottom: 24px; padding-bottom: 10px; border-bottom: 1px solid var(--border);
+  font-weight: 600;
+}
+.toc-list { list-style: none; }
+.toc-list li {
+  padding: 8px 0; border-bottom: 1px dashed var(--border-light);
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 14px;
+}
+.toc-section { font-weight: 500; color: var(--brown); }
+.toc-list li.toc-part {
+  background: var(--parchment-deep); color: var(--brown); padding: 10px 16px;
+  margin: 4px -16px; border-radius: 3px; border: none; border-bottom: none;
+  font-weight: 600; font-size: 14px;
+}
+
+.section { page-break-before: always; }
+.section:first-of-type { page-break-before: auto; }
+.section-header {
+  border-left: 3px solid var(--gold-line);
+  color: var(--brown); padding: 12px 22px; margin: 0 0 28px;
+}
+.section-header .section-number {
+  color: var(--gold); font-family: 'Inter', sans-serif;
+  font-size: 10px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase;
+}
+.section-header h2 {
+  font-family: "Noto Serif SC", serif; font-size: 21px; font-weight: 700;
+  margin-top: 2px; border: none; color: var(--brown) !important; padding-bottom: 0;
+}
+
+h1 {
+  font-family: "Noto Serif SC", "Crimson Pro", serif; font-size: 22px; color: var(--brown);
+  margin: 32px 0 14px; font-weight: 600;
+}
+h2 {
+  font-family: "Noto Serif SC", "Crimson Pro", serif; font-size: 18px; color: var(--brown);
+  margin: 28px 0 12px; font-weight: 600;
+}
+h3 {
+  font-size: 15px; font-weight: 600; color: var(--brown);
+  margin: 22px 0 8px; padding-left: 10px;
+  border-left: 2px solid var(--gold-line);
+}
+h4 { font-size: 14px; font-weight: 600; color: var(--brown-light); margin: 16px 0 6px; }
+p { margin: 0 0 12px; text-align: justify; }
+
+table {
+  width: 100%; border-collapse: collapse; margin: 10px 0 20px;
+  font-size: 12px; line-height: 1.5;
+}
+thead th {
+  background: var(--table-head-bg); color: var(--brown);
+  padding: 7px 10px; text-align: left;
+  font-weight: 600; font-size: 11px;
+  border-bottom: 1.5px solid var(--gold-line);
+}
+tbody td { padding: 6px 10px; border-bottom: 1px solid var(--border-light); vertical-align: top; }
+tbody tr:nth-child(even) { background: var(--table-stripe); }
+
+table:has(th:nth-child(10)) { font-size: 10px; }
+table:has(th:nth-child(10)) th,
+table:has(th:nth-child(10)) td { padding: 4px 3px; text-align: center; white-space: nowrap; }
+table:has(th:nth-child(10)) th:first-child,
+table:has(th:nth-child(10)) td:first-child { text-align: left; font-weight: 600; }
+
+blockquote {
+  border-left: 2px solid var(--gold-line);
+  background: var(--parchment-deep);
+  padding: 10px 16px; margin: 14px 0; border-radius: 0 3px 3px 0;
+  color: var(--text-light); font-size: 13px;
+}
+blockquote strong { color: var(--brown); font-style: normal; }
+
+ul, ol { margin: 6px 0 14px 22px; }
+li { margin-bottom: 3px; }
+
+strong { color: var(--brown); }
+code {
+  background: var(--parchment-deep); padding: 1px 4px; border-radius: 2px;
+  font-size: 12px; color: var(--brown-light);
+  font-family: 'Inter', monospace;
+}
+pre {
+  background: #3d352c; color: #ede6d8; padding: 14px 18px; border-radius: 4px;
+  margin: 14px 0; font-size: 11px; line-height: 1.6; overflow-x: auto; white-space: pre-wrap;
+}
+pre code { background: transparent; border: none; color: inherit; padding: 0; }
+hr { border: none; border-top: 1px dashed var(--border-light); margin: 24px 0; }
+
+.page-break { page-break-before: always; }
+.footer-note {
+  margin-top: 30px; padding-top: 14px; border-top: 1px solid var(--border-light);
+  font-size: 10px; color: var(--text-muted); text-align: center;
+}
+</style></head>
+<body>
+<div class="cover">
+  <div class="cover-top">数据驱动吠陀占星</div>
+  <h1>吠陀占星</h1>
+  <div class="cover-accent">完 整 解 读</div>
+  <div class="cover-ornament"></div>
+  <div class="subtitle">开源版 | 核心 完整报告</div>
+  <div class="cover-meta"><div class="cover-meta-grid">
+    <div><dt>客户</dt><dd>Vedic Full Chart Analysis - 2002</dd></div>
+    <div><dt>上升</dt><dd>Libra</dd></div>
+    <div><dt>信息</dt><dd>— | —</dd></div>
+    <div><dt>套餐</dt><dd>核心</dd></div>
+    <div><dt>体系</dt><dd>Parashari Jyotish | KN Rao School</dd></div>
+    <div><dt>软件</dt><dd>Jagannatha Hora v8.0 | True Chitrapaksha (Lahiri系, 差<1′)</dd></div>
+    <div><dt>大运</dt><dd>Vimsottari (Mahadasha + Antardasha)</dd></div>
+    <div><dt>量化</dt><dd>Shadbala, Ashtakavarga (SAV/BAV), D9 Navamsha</dd></div>
+  </div></div>
+</div><div class="toc"><h2>目录</h2><ul class="toc-list"><li class="toc-part">第一部分：身份概览</li><li class="toc-part">第二部分A：行星审计（日/月）</li><li class="toc-part">第二部分B：行星审计（火/水）</li><li class="toc-part">第二部分C：行星审计（木/金）</li><li class="toc-part">第二部分D：行星审计（土/罗/计 + 总结）</li><li class="toc-part">第三部分A：D9盘深度审计</li><li class="toc-part">第三部分B：分盘交叉分析</li><li class="toc-part">第四部分A：宫位诊断（1-6宫）</li><li class="toc-part">第四部分B：宫位诊断（7-12宫）</li><li class="toc-part">第五部分：人生架构总结</li><li class="toc-part">第五部分（续）：人生架构总结</li><li class="toc-part">附录：技术附录</li></ul></div>
+<div class="section">
+  <div class="section-header">
+    <div class="section-number">Section 01</div>
+    <h2>第一部分：身份概览</h2>
+  </div>
+  <h1>身份概览</h1>
+<blockquote>
+<p>分析范围：vedic-calculator 直接计算（2002-07-10 14:00，山西吕梁孝义），13项校验全过
+出生时间：精确到分钟；出生地按孝义市城区坐标（约111.78°E, 37.14°N），未精确到镇</p>
+</blockquote>
+<h2>1. 上升星座与命主星</h2>
+<p>上升天秤座8°34′（Swati 第1分度，星宿主Rahu）。</p>
+<p>天秤是你的舞台：注重平衡、关系、审美和公正。命主星金星落在第11宫狮子座，力量108%（中），是你的Core-Driver（身兼1/8宫主）。翻译成人话：你的身份感长在"收入、人脉、被看见"上——你越有自己的圈子和位置，越觉得自己是完整的；金星中状态，你的自我要靠"关系和成果"喂。</p>
+<p>一句话：你这盘的主角是金星，它站在"收入与人脉"的舞台上，状态中规中矩，但你全盘的强星很多，整体是"高配置盘"。</p>
+<h2>2. 月亮概况</h2>
+<p>月亮双子座第9宫21°35′，盈月，星宿 Punarvasu（星宿主木星）。</p>
+<p>月亮是你的内心底色：双子让它灵、快、爱交流，落第9宫（远方、导师、信仰）让它的安全感绑在"学习、旅行、见世面"上——你越往外走越安心；盈月有后劲、记得久。月亮管你的第10宫（事业），落9宫：事业与教育/远方绑定。</p>
+<h2>3. 当前大运</h2>
+<p>土星大运（2016年8月～2035年8月，19年），当前小运土星-太阳（2026年8月5日～2027年7月18日），当前三级运土星-太阳-太阳（2026年8月5日～8月22日，即今天）。</p>
+<p>你正在土星大运（AK+Yogakaraka）中段：这是"责任、事业、家宅"的19年建设期；当前小运太阳（AmK，180%全盘最强）落9宫：教育、远方、身份主题正在被激活。</p>
+<h2>4. 九星力量一览</h2>
+<table>
+<thead>
+<tr>
+<th>排名</th>
+<th>行星</th>
+<th>Shadbala</th>
+<th>状态速览</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Sun</td>
+<td>180.4%</td>
+<td>最强；AmK；L11落9宫</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Mars</td>
+<td>154.4%</td>
+<td>强但落陷（强力补救）；L2/L7落10宫</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Jupiter</td>
+<td>132.8%</td>
+<td>入旺落10宫；Hamsa；DK</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Mercury</td>
+<td>112.9%</td>
+<td>入庙；MK；L9/L12落9宫</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Moon</td>
+<td>111.0%</td>
+<td>L10落9宫；BK</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Venus</td>
+<td>108.4%</td>
+<td>命主；Core-Driver；PK</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Saturn</td>
+<td>102.0%</td>
+<td>AK；Yogakaraka；至友落8宫</td>
+</tr>
+<tr>
+<td>Rahu</td>
+<td>—</td>
+<td>—</td>
+<td>8宫金牛，定位星Venus中</td>
+</tr>
+<tr>
+<td>Ketu</td>
+<td>—</td>
+<td>—</td>
+<td>2宫天蝎，定位星Mars强</td>
+</tr>
+</tbody>
+</table>
+<p>一句话：全盘没有弱星，最亮的牌是太阳（180%）和木星（入旺10宫），最需要注意的短板是"火星落陷"——行动力强但容易翻车，好在有强力补救。</p>
+<h2>5. 八字速览</h2>
+<p>公历2002年7月10日（农历壬午年六月初一）14:00，八字：壬午 丁未 己卯 辛未。己土日主生未月（身强），喜金水木，忌火土；食神辛金透时干吐秀，七杀乙木坐日支，正财壬水虚浮——才华和表达是优点，早年期财星弱。</p>
+</div>
+<div class="section">
+  <div class="section-header">
+    <div class="section-number">Section 02</div>
+    <h2>第二部分A：行星审计（日/月）</h2>
+  </div>
+  <h1>P1-P12 行星审计：Group 1（Sun + Moon）</h1>
+<h2>——— 太阳（Sun）：全盘最强，落在教育/远方宫 ———</h2>
+<p>【这颗星对你意味着什么】</p>
+<p>太阳是你全盘最强的星（180.4%），是你的事业指示星（AmK），管第11宫（收入、人脉），落在第9宫双子座。翻译成人话：你的事业指示星最强，而且落在好运、导师、高等教育的宫位——你的事业主线就是"学习、远方、见识、传播"；太阳管11宫落9宫：收入与人脉靠"学历和远方"打开，你越读书、越见世面，越能赚钱和被看见。</p>
+<p>太阳状态：力量第1（强），但复合尊贵度"敌方"（双子座主水星与太阳为敌）——能力极强、环境偏紧：你容易"明明很强却觉得不被认可"。太阳在Punarvasu星宿（星宿主木星）：你的权威/自我底色带"教育、扩张"色彩。</p>
+<p>【好坏两面都要说】</p>
+<p>好的一面：180%+落9宫+AmK，教育/远方是你的人生杠杆，学历、作品、传播都能做大；太阳管11宫，人脉和收入会跟见识一起涨。坏的一面：敌方位让"被认可"来得慢——你需要主动晒成果，不能等别人发现。</p>
+<p>【当下与未来怎么影响你】</p>
+<p>太阳正在当前小运值班（土星-太阳，2026.8-2027.7）：教育、远方、身份主题被激活，适合定学历方向、考学、出远门。太阳大运在2079-2085（太远，不做事件判断）。</p>
+<p>【参数表】</p>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>落宫/落座</td>
+<td>第9宫 双子座 23°57′</td>
+</tr>
+<tr>
+<td>主身份（P1）</td>
+<td>Growth-Hacker（L11，MT11）</td>
+</tr>
+<tr>
+<td>复合尊贵度（P7）</td>
+<td>敌方（环境掣肘）</td>
+</tr>
+<tr>
+<td>Shadbala（P9）</td>
+<td>180.4%，排名1（强）</td>
+</tr>
+<tr>
+<td>年龄状态（P8）</td>
+<td>成熟期</td>
+</tr>
+<tr>
+<td>星宿（P11）</td>
+<td>Punarvasu（星宿主木星）</td>
+</tr>
+<tr>
+<td>掌宫资源（P4）</td>
+<td>11宫(Le)SAV=33（溢出）</td>
+</tr>
+<tr>
+<td>落宫资源（P6）</td>
+<td>9宫(Ge)SAV=23（逆风但力量强）</td>
+</tr>
+<tr>
+<td>相位（P10）</td>
+<td>照3宫</td>
+</tr>
+<tr>
+<td>Karaka</td>
+<td>AmK（事业指示星）</td>
+</tr>
+</tbody>
+</table>
+<h2>——— 月亮（Moon）：L10落9宫，事业跟着远方走 ———</h2>
+<p>【这颗星对你意味着什么】</p>
+<p>月亮管你的第10宫（事业、地位），落在第9宫双子座，力量111%（第5），是你的兄弟指示星（BK）。翻译成人话：你的事业主星落在"教育、远方、导师"宫——你的事业不是"守着一个地方"型，是"越走越远、越学越大"型；月亮落9宫，你的安全感也绑在"见世面"上。</p>
+<p>月亮状态：中性尊贵，盈月有后劲；Punarvasu星宿（星宿主木星）——内心的底色带"教育、扩张"色彩。月亮和太阳、水星同落9宫（三光聚9宫）：你的教育、远方、表达三条线完全重合——学习就是你的事业，表达就是你的财富。</p>
+<p>【好坏两面都要说】</p>
+<p>好的一面：L10落9宫+三光聚9宫，学历和远方是事业主线，读研、出国、跨文化都强烈支持；月亮力量中上，情绪供给不差。坏的一面：月亮管10宫落9宫，事业"锚点在外"——你需要经常出门、换环境才有事业动力，稳定小城会憋屈你。</p>
+<p>【当下与未来怎么影响你】</p>
+<p>月亮在土星大运里的小运是土星-月亮（2027年7月-2029年初，约1.5年）：事业方向进一步定在"教育/远方"上。月亮大运在2085-2095（太远）。</p>
+<p>【参数表】</p>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>落宫/落座</td>
+<td>第9宫 双子座 21°35′</td>
+</tr>
+<tr>
+<td>主身份（P1）</td>
+<td>Trader（L10，MT8）</td>
+</tr>
+<tr>
+<td>复合尊贵度（P7）</td>
+<td>中性</td>
+</tr>
+<tr>
+<td>Shadbala（P9）</td>
+<td>111.0%，排名5（中）</td>
+</tr>
+<tr>
+<td>年龄状态（P8）</td>
+<td>成熟期</td>
+</tr>
+<tr>
+<td>星宿（P11）</td>
+<td>Punarvasu（星宿主木星）</td>
+</tr>
+<tr>
+<td>掌宫资源（P4）</td>
+<td>10宫(Cn)SAV=26（平稳）</td>
+</tr>
+<tr>
+<td>落宫资源（P6）</td>
+<td>9宫(Ge)SAV=23（逆风）</td>
+</tr>
+<tr>
+<td>相位（P10）</td>
+<td>照3宫</td>
+</tr>
+<tr>
+<td>Karaka</td>
+<td>BK（兄弟指示星）</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="section">
+  <div class="section-header">
+    <div class="section-number">Section 03</div>
+    <h2>第二部分B：行星审计（火/水）</h2>
+  </div>
+  <h1>P1-P12 行星审计：Group 2（Mars + Mercury）</h1>
+<h2>——— 火星（Mars）：财富+婚姻主星落10宫，强但落陷 ———</h2>
+<p>【这颗星对你意味着什么】</p>
+<p>火星管你的第2宫（财富）和第7宫（婚姻），落在第10宫巨蟹座，力量154.4%（全盘第2，强），但复合尊贵度"落陷"（巨蟹是火星陷地）。翻译成人话：你的钱和婚姻都长在"事业"里——嫁谁、怎么赚钱，都跟你的职业绑在一起；火星力量很强（154%），但落陷让"强"变"拧"：行动力大、容易硬碰硬、急了会翻车。</p>
+<p>落陷补救检查：火星落10宫（角宫，位置补救）+ 木星入旺同宫紧合（吉星外援，距离2°50′）——满足2条补救，属"强力补救"（效力恢复70-90%）：落陷的副作用被明显缓冲，但"强中带拧"的底色仍在。火星是Pushya星宿（星宿主土星）：行动带"责任、纪律"色彩。</p>
+<p>【好坏两面都要说】</p>
+<p>好的一面：154%的力量+落10宫，事业行动力极强，适合拼、适合闯；管2宫落10宫，财在事业里挣；管7宫落10宫，婚姻对象大概率是"事业型、同行或工作中认识"。坏的一面：落陷，急了容易做错决定（尤其财务和关系）；婚姻和钱都绑事业，事业一波动，家事就跟着动。</p>
+<p>【当下与未来怎么影响你】</p>
+<p>火星在土星大运里的相关小运是土星-火星（2033年底-2035年初，约1年）：事业财和关系主题收尾。火星大运在2095-2102（太远）。</p>
+<p>【参数表】</p>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>落宫/落座</td>
+<td>第10宫 巨蟹座 3°57′</td>
+</tr>
+<tr>
+<td>主身份（P1）</td>
+<td>Trader（L2+L7，MT7）</td>
+</tr>
+<tr>
+<td>复合尊贵度（P7）</td>
+<td>落陷（NBRY强力补救）</td>
+</tr>
+<tr>
+<td>Shadbala（P9）</td>
+<td>154.4%，排名2（强）</td>
+</tr>
+<tr>
+<td>年龄状态（P8）</td>
+<td>婴儿期</td>
+</tr>
+<tr>
+<td>星宿（P11）</td>
+<td>Pushya（星宿主土星）</td>
+</tr>
+<tr>
+<td>掌宫资源（P4）</td>
+<td>2宫(Sc)SAV=28 / 7宫(Ar)SAV=37（溢出）</td>
+</tr>
+<tr>
+<td>落宫资源（P6）</td>
+<td>10宫(Cn)SAV=26（平稳）</td>
+</tr>
+<tr>
+<td>相位（P10）</td>
+<td>照1/4/5宫</td>
+</tr>
+<tr>
+<td>Karaka</td>
+<td>GK（障碍指示星）</td>
+</tr>
+</tbody>
+</table>
+<h2>——— 水星（Mercury）：入庙落9宫，表达是才华也是损耗 ———</h2>
+<p>【这颗星对你意味着什么】</p>
+<p>水星管你的第9宫（好运、导师、远方）和第12宫（损耗、海外、灵性），落在第9宫双子座（入庙），力量112.9%（第4），是你的母亲指示星（MK）。翻译成人话：你的表达和思维是"入庙"状态——学习、说话、写作、传播是你的强项；9宫主落9宫（自归），你的好运通道就是"知识和远方"本身。</p>
+<p>水星是Ardra星宿（星宿主Rahu）：思维带"穿透、探索、容易想深"色彩。水星管12宫：表达是你的才华，也是你的损耗——想太多、说太多、操心太多都会消耗你；它落9宫，你的"远方"和"损耗"绑定：出去闯是充电，但也容易透支。</p>
+<p>【好坏两面都要说】</p>
+<p>好的一面：入庙+落9宫+三光聚9宫，教育、传播、跨文化是绝对主线，考试、写作、表达都有底。坏的一面：管12宫，操心型损耗是你的常态——容易替别人想太多、把远方和理想化背成负担。</p>
+<p>【当下与未来怎么影响你】</p>
+<p>水星大运在2035-2052年（17年）：那是你"表达+远方"全面兑现的大运，属于你一生的黄金期之一。当前（2026）水星在9宫，配合太阳小运，适合定学历方向和作品。</p>
+<p>【参数表】</p>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>落宫/落座</td>
+<td>第9宫 双子座 11°32′</td>
+</tr>
+<tr>
+<td>主身份（P1）</td>
+<td>Destroyer（L9+L12，MT12）</td>
+</tr>
+<tr>
+<td>复合尊贵度（P7）</td>
+<td>入庙（Own Sign）</td>
+</tr>
+<tr>
+<td>Shadbala（P9）</td>
+<td>112.9%，排名4（中）</td>
+</tr>
+<tr>
+<td>年龄状态（P8）</td>
+<td>少年期</td>
+</tr>
+<tr>
+<td>星宿（P11）</td>
+<td>Ardra（星宿主Rahu）</td>
+</tr>
+<tr>
+<td>掌宫资源（P4）</td>
+<td>9宫(Ge)SAV=23 / 12宫(Aq)SAV=19（低）</td>
+</tr>
+<tr>
+<td>落宫资源（P6）</td>
+<td>9宫(Ge)SAV=23（逆风但入庙）</td>
+</tr>
+<tr>
+<td>相位（P10）</td>
+<td>照3宫</td>
+</tr>
+<tr>
+<td>Karaka</td>
+<td>MK（母亲指示星）</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="section">
+  <div class="section-header">
+    <div class="section-number">Section 04</div>
+    <h2>第二部分C：行星审计（木/金）</h2>
+  </div>
+  <h1>P1-P12 行星审计：Group 3（Jupiter + Venus）</h1>
+<h2>——— 木星（Jupiter）：入旺落10宫，Hamsa成立，你的扩张主引擎 ———</h2>
+<p>【这颗星对你意味着什么】</p>
+<p>木星管你的第3宫（表达、勇气）和第6宫（竞争、服务），落在第10宫巨蟹座、入旺，是Hamsa贤者格局（五大贤者之一），也是你的配偶指示星（DK）。翻译成人话：你的事业宫里坐着入旺的木星——扩张、教育、导师、资源整合全往事业上堆，这是全盘最值钱的配置之一；作为DK，你的配偶能量带"智慧、扩张、有事业心"色彩。</p>
+<p>木星力量132.8%（第3），入旺落10宫（吉路）：状态极好。它是Punarvasu星宿（星宿主木星自己）：命主星? 不，木星管3/6，Punarvasu归木星——你的"扩张"底色非常纯正：靠学习和教人立身。</p>
+<p>【好坏两面都要说】</p>
+<p>好的一面：Hamsa成立+入旺10宫，事业有"智慧型领导力"加持——适合教育、导师、管理、咨询；木星管6宫落10宫，竞争力也靠专业和服务赢。坏的一面：木星管6宫，事业里的竞争和健康议题是常态；它紧合落陷火星（2°50′），事业里"扩张"和"拧劲"会同时出现——你越大刀阔斧，越要防冲动。</p>
+<p>【当下与未来怎么影响你】</p>
+<p>木星大运在2000-2016年（已过）；它在土星大运里的小运是土星-木星（2033年中-2035年8月，收尾段）：事业扩张的总结期。当前（2026）过运木星正好落你的10宫（巨蟹）：事业宫正在被过运点亮，适合推进学历和职业身份。</p>
+<p>【参数表】</p>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>落宫/落座</td>
+<td>第10宫 巨蟹座 1°07′</td>
+</tr>
+<tr>
+<td>主身份（P1）</td>
+<td>Growth-Hacker（L3+L6，MT3）</td>
+</tr>
+<tr>
+<td>复合尊贵度（P7）</td>
+<td>入旺（Exalted）</td>
+</tr>
+<tr>
+<td>Shadbala（P9）</td>
+<td>132.8%，排名3（中偏强）</td>
+</tr>
+<tr>
+<td>年龄状态（P8）</td>
+<td>婴儿期</td>
+</tr>
+<tr>
+<td>星宿（P11）</td>
+<td>Punarvasu（星宿主木星）</td>
+</tr>
+<tr>
+<td>掌宫资源（P4）</td>
+<td>3宫(Sg)SAV=27 / 6宫(Vi)SAV=33（溢出）</td>
+</tr>
+<tr>
+<td>落宫资源（P6）</td>
+<td>10宫(Cn)SAV=26（平稳）</td>
+</tr>
+<tr>
+<td>相位（P10）</td>
+<td>照2/4/6宫（Ketu）</td>
+</tr>
+<tr>
+<td>格局（P12）</td>
+<td>Hamsa成立</td>
+</tr>
+<tr>
+<td>Karaka</td>
+<td>DK（配偶指示星）</td>
+</tr>
+</tbody>
+</table>
+<h2>——— 金星（Venus）：命主落11宫，自我价值绑在"被看见" ———</h2>
+<p>【这颗星对你意味着什么】</p>
+<p>金星是你的命主星（第1宫主），同时管第8宫（深度、危机），落在第11宫狮子座，力量108.4%（第6），是Core-Driver（身兼吉凶）。翻译成人话：你的身份感长在"收入、人脉、圈子"上——你越有位置、越被看见，越觉得自己完整；金星管8宫，你的"深度资源"和"危机处理"也借它落地。</p>
+<p>金星是Magha星宿（星宿主Ketu）：你的魅力带"权威、家族、传统"底色；作为子女指示星（PK），孩子/创作主题与你绑定。</p>
+<p>【好坏两面都要说】</p>
+<p>好的一面：命主落11宫，人脉和圈子是你的自我舞台，收入、社交、愿望实现都旺你；金星管8宫落11宫，你的人脉能转化成深层资源。坏的一面：金星中状态+管8宫，你的"面子"和"深度压力"容易互相放大——越要体面，越怕失控；自我价值绑在"被看见"上，独处时会掉自信。</p>
+<p>【当下与未来怎么影响你】</p>
+<p>金星大运在2059-2079年（20年）：那是你"人脉+收入+魅力"全面兑现的大运。当前（2026）金星在11宫，配合11宫SAV=33溢出，你的圈子正在为未来蓄力。</p>
+<p>【参数表】</p>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>落宫/落座</td>
+<td>第11宫 狮子座 5°25′</td>
+</tr>
+<tr>
+<td>主身份（P1）</td>
+<td>Core-Driver（L1+L8，MT1）</td>
+</tr>
+<tr>
+<td>复合尊贵度（P7）</td>
+<td>中性</td>
+</tr>
+<tr>
+<td>Shadbala（P9）</td>
+<td>108.4%，排名6（中）</td>
+</tr>
+<tr>
+<td>年龄状态（P8）</td>
+<td>婴儿期</td>
+</tr>
+<tr>
+<td>星宿（P11）</td>
+<td>Magha（星宿主Ketu）</td>
+</tr>
+<tr>
+<td>掌宫资源（P4）</td>
+<td>1宫(Li)SAV=28 / 8宫(Ta)SAV=28</td>
+</tr>
+<tr>
+<td>落宫资源（P6）</td>
+<td>11宫(Le)SAV=33（溢出）</td>
+</tr>
+<tr>
+<td>相位（P10）</td>
+<td>照5宫</td>
+</tr>
+<tr>
+<td>Karaka</td>
+<td>PK（子女指示星）</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="section">
+  <div class="section-header">
+    <div class="section-number">Section 05</div>
+    <h2>第二部分D：行星审计（土/罗/计 + 总结）</h2>
+  </div>
+  <h1>P1-P12 行星审计：Group 4（Saturn + Rahu + Ketu）</h1>
+<h2>——— 土星（Saturn）：AK+Yogakaraka至友落8宫，你一生的"深水舵手" ———</h2>
+<p>【这颗星对你意味着什么】</p>
+<p>土星管你的第4宫（家庭）和第5宫（创造、恋爱、孩子），落在第8宫金牛座，至友尊贵、力量102%（第7，但全盘无弱星），是你的灵魂指示星（AK）和Yogakaraka（功能吉星）。翻译成人话：你的灵魂课题长在"家庭责任+深度转化"上——你这辈子要学会"在深水里稳住"；土星至友+8宫（深水区），你的长期主义、危机处理、资源整合是底层能力，越老越稳。</p>
+<p>土星是Mrigashira星宿（星宿主火星）：你的责任带"寻找、探索"色彩。作为AK+Yogakaraka，土星是这盘"最好的暗牌"：它管4/5宫落8宫，家庭和孩子议题会通过"深度课题"展开——晚婚晚育更稳。</p>
+<p>【好坏两面都要说】</p>
+<p>好的一面：AK+Yogakaraka至友，你的长期耐力、责任感和资源整合是顶配；8宫落点让它在研究、危机、金融、心理领域最能发挥。坏的一面：土星管4/5宫落8宫，家庭和孩子的"责任压力"会渗进深层——家里的事容易让你"想深、扛重"。</p>
+<p>【当下与未来怎么影响你】</p>
+<p>你正走在土星大运（2016-2035，19年）：这是你AK+Yogakaraka的主场大运——一生只有一次，正是"责任建设期"。当前小运土星-太阳（2026.8-2027.7）：教育/远方/身份主题；土星大运到2035年8月收尾。</p>
+<p>【参数表】</p>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>落宫/落座</td>
+<td>第8宫 金牛座 28°30′</td>
+</tr>
+<tr>
+<td>主身份（P1）</td>
+<td>Yogakaraka（L4+L5，MT5）</td>
+</tr>
+<tr>
+<td>复合尊贵度（P7）</td>
+<td>至友（环境支持）</td>
+</tr>
+<tr>
+<td>Shadbala（P9）</td>
+<td>102.0%，排名7（中）</td>
+</tr>
+<tr>
+<td>年龄状态（P8）</td>
+<td>成熟期</td>
+</tr>
+<tr>
+<td>星宿（P11）</td>
+<td>Mrigashira（星宿主火星）</td>
+</tr>
+<tr>
+<td>掌宫资源（P4）</td>
+<td>4宫(Cn)SAV=28 / 5宫(Le)SAV=27</td>
+</tr>
+<tr>
+<td>落宫资源（P6）</td>
+<td>8宫(Ta)SAV=28（平稳）</td>
+</tr>
+<tr>
+<td>相位（P10）</td>
+<td>照2/5/10宫（Jupiter、Ketu、Mars）</td>
+</tr>
+<tr>
+<td>Karaka</td>
+<td>AK（灵魂指示星）</td>
+</tr>
+</tbody>
+</table>
+<h2>——— Rahu（罗睺）：落在8宫的"深层野心" ———</h2>
+<p>【结果链】</p>
+<p>舞台：Rahu落在第8宫金牛座——深度转化、危机、共享资源、研究。它把你的野心指向"深水区"：研究、心理、金融、危机处理、别人的资源——你不是喜欢浅层热闹的人，你的扩张都在深层。</p>
+<p>D1执行者：金牛座定位星是金星（你的命主，落11宫，108%）。Rahu的执行者是金星：扩张的落地方式靠"人脉、圈子、被看见"——你的深层野心需要借"关系和平台"落地。</p>
+<p>分盘兑现：D9里Rahu落巨蟹第8宫（与木星同宫，深层）；D10里Rahu落狮子第9宫——教育/远方领域被扩张点名。</p>
+<p>Dasha接力：Rahu大运在2102-2120年（太远）。当前阶段Rahu在8宫，配合土星AK同宫：深层课题（家庭、资源、心理）是这19年大运的背景色。最强反证：8宫SAV=28平稳，深层不是"灾难场"而是"研究场"。</p>
+<h2>——— Ketu（计都）：落在2宫的"财务断连" ———</h2>
+<p>【结果链】</p>
+<p>舞台：Ketu落在第2宫天蝎座——财富、家庭价值、语言。它给财务的纹理是"降低附着"：钱不是你的执念，但越是"放下对钱的执着"，钱越稳；它也提示"家庭财务"有断连重组周期。</p>
+<p>D1执行者：天蝎座定位星是火星（你的财富+婚姻主星，落10宫落陷但强力补救）。Ketu的执行者是火星：财务和婚姻的"断连"会借事业发生——事业变动会带动财务/关系的重组。</p>
+<p>分盘兑现：D9里Ketu落摩羯第2宫（财富深层）；D10里Ketu落水瓶第3宫——表达/资源重组。</p>
+<p>Dasha接力：Ketu大运在2052-2059年（7年）：那7年适合"财务/家庭价值断舍离"——清掉不适合的资产和关系，之后进入金星大运（2059-2079）的人脉变现期。最强反证：2宫SAV=28平稳+11宫33溢出，财富硬件不差，Ketu的断连是筛选不是损失。</p>
+<p>【参数表（节点）】</p>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>Rahu</th>
+<th>Ketu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>落宫/落座</td>
+<td>第8宫 金牛座 22°25′</td>
+<td>第2宫 天蝎座 22°25′</td>
+</tr>
+<tr>
+<td>定位星</td>
+<td>Venus（命主，108%，11宫）</td>
+<td>Mars（154%落陷补救，10宫）</td>
+</tr>
+<tr>
+<td>落宫性质</td>
+<td>凶路（8宫）</td>
+<td>吉路（2宫）</td>
+</tr>
+<tr>
+<td>紧密合相（&lt;5°）</td>
+<td>无（与土星同宫约6°）</td>
+<td>无</td>
+</tr>
+<tr>
+<td>整体强弱</td>
+<td>混合（定位星中）</td>
+<td>混合（执行者强但落陷）</td>
+</tr>
+<tr>
+<td>相位</td>
+<td>照2宫</td>
+<td>照8宫</td>
+</tr>
+<tr>
+<td>星宿</td>
+<td>Rohini（Moon）</td>
+<td>Jyeshtha（Mercury）</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="section">
+  <div class="section-header">
+    <div class="section-number">Section 06</div>
+    <h2>第三部分A：D9盘深度审计</h2>
+  </div>
+  <h1>Step 2：D9 Navamsha 逐星深度审计</h1>
+<blockquote>
+<p>D9 Lagna 射手座（D9-Lagna主=木星），分盘可信度：✅ 审计区间内稳定</p>
+</blockquote>
+<h2>D9 总判断：深层"扩张与自主"全在</h2>
+<p>木星D9 Vargottama且入旺（巨蟹8宫）、金星D9自庙（金牛6宫）、火星D9友方（狮子9宫）、土星D9友方（处女10宫）——深层里扩张、魅力、行动、责任四张牌都立住了。短板是太阳D9敌方位（金牛6宫）——深层自我认同需要"被专业验证"。</p>
+<h2>逐星审计</h2>
+<h3>木星（DK）D9 巨蟹座第8宫（Vargottama，入旺）</h3>
+<p>配偶指示星在深层Vargottama且入旺：婚姻深层的"扩张与滋养"能力极强——你的配偶能量带"智慧、有事业心、能撑大场面"色彩；D9-L1（线A）也是木星落8宫：深层自我靠"深度转化+扩张"立住。</p>
+<h3>金星（L1+L8）D9 金牛座第6宫（自庙）</h3>
+<p>命主星深层自庙、落服务宫：你的自我深层靠"专业服务"立住——越专业越完整；金星自庙说明深层魅力是站得住的，8宫主（深度资源）在深层也稳。</p>
+<h3>火星（L2+L7）D9 狮子座第9宫（友方）</h3>
+<p>财富+婚姻主星在深层友方、落教育/远方宫：你的钱和婚姻深层都与"学习、远方"绑定——另一半可能来自教育圈或异地，财富靠见识打开。D9火星不再是落陷（本命落陷有补救），深层更顺。</p>
+<h3>太阳（AmK）D9 金牛座第6宫（敌方）</h3>
+<p>事业指示星深层敌方位、落服务宫：深层里你觉得"要做得足够专业才配被认可"——自我要求高，容易过度努力。</p>
+<h3>水星（MK）D9 摩羯座第2宫（中性）</h3>
+<p>母亲指示星深层落财富宫：母亲一脉的能量场与"家庭财务"绑定；水星管9/12，深层里教育是"家里的投资"。</p>
+<h3>土星（AK）D9 处女座第10宫（友方）</h3>
+<p>灵魂指示星深层友方、落事业宫：你的深层责任和事业完全绑定——这辈子"把责任做进事业"就是你的路。</p>
+<h3>节点</h3>
+<p>Rahu D9 巨蟹第8宫（与木星同宫）：深层"扩张+深度"绑定；Ketu D9 摩羯第2宫：深层财务有断连重组，但木星Vargottama托底。</p>
+<h2>结算标签</h2>
+<ul>
+<li>婚姻深层：DK木星Vargottama入旺 → "关系有扩张力，配偶事业型"</li>
+<li>事业深层：AK土星落10宫 → "责任做进事业，越老越稳"</li>
+<li>自我深层：金星自庙6宫 → "专业服务立身"</li>
+<li>教育主线：三光聚9宫+木星入旺10宫 → "学历和远方是人生杠杆"</li>
+</ul>
+</div>
+<div class="section">
+  <div class="section-header">
+    <div class="section-number">Section 07</div>
+    <h2>第三部分B：分盘交叉分析</h2>
+  </div>
+  <h1>Step 2：D10 / D4 / D5 分盘交叉审计</h1>
+<h2>D10 Dasamsha（事业兑现层）</h2>
+<p>D10 Lagna 射手座（分盘命主=木星），水星D10入旺（处女10宫！）、金星D10落陷（处女10宫）、土星D10入旺（天秤11宫）。组合翻译成人话：你的事业主星（D10-L10=水星）在事业宫入旺——事业靠"表达、分析、专业"兑现，而且兑现力强；金星落陷同宫：事业里的"魅力/关系"是短板，你的事业走"专业"不走"人情"。</p>
+<p>火星D10自庙（白羊5宫）、木星D10自庙（双鱼4宫）：事业里的创造力和扩张力都有底。事业特征：知识+表达+专业，适合教育、传播、咨询、研究；土星D10入旺11宫：收入和人脉的长期主义极强。</p>
+<h2>D4 Chaturthamsha（家宅兑现层）</h2>
+<p>D4 Lagna 摩羯座（D4-L1=土星自庙落2宫）：家宅的"底子"极稳——家里有长期资产和责任感；木星D4入旺（巨蟹7宫）、火星D4落陷（巨蟹7宫）：家宅里的"扩张与冲突"同在，家里的事容易大起大落但能收；月亮D4落12宫：家与"远方、幕后"绑定，定居偏异地。Rahu落D4第11宫：家宅与圈子/收入绑定。</p>
+<h2>D5 Panchamsha（创造/学习兑现层）</h2>
+<p>D5 Lagna 水瓶座（D5-L1=土星落10宫敌）：学习靠"长期主义+责任驱动"；木星D5敌方位（金牛4宫）：灵感和扩张的深层供给偏紧，属后天努力型；水星D5落命宫（中）：表达是学习主通道。Rahu/Ketu同落D5第12宫：学习有"幕后重组"周期。</p>
+<h2>分盘交叉结论</h2>
+<p>三张分盘指向：事业靠"专业表达"（D10水星入旺10宫），家宅靠"长期底子+异地"（D4土星自庙2宫+月亮12宫），学习靠"责任+表达"（D5土星10宫+水星命宫）。她的事业主线极清楚：教育、传播、研究、咨询，且"专业&gt;人情"。</p>
+</div>
+<div class="section">
+  <div class="section-header">
+    <div class="section-number">Section 08</div>
+    <h2>第四部分A：宫位诊断（1-6宫）</h2>
+  </div>
+  <h1>Step 3：宫位诊断（1-6宫）</h1>
+<h2>1宫 天秤座（自我/身体/性格）SAV=28</h2>
+<p>1宫主金星落11宫（中，Core-Driver）：你的自我长在"人脉、被看见"上；火星（落陷补救）从10宫照1宫：行动力会注入自我，但带拧劲——你越急越容易"硬碰硬"。1宫SAV28平稳：自我资源正常，不弱也不溢出；你的自信主要靠"事业成果+圈子认可"喂。</p>
+<h2>2宫 天蝎座（财富/家庭价值/语言）SAV=28</h2>
+<p>2宫主火星落10宫（落陷补救），租客Ketu。财富靠"事业"挣（火星落10），但落陷让"财路"带拧劲；Ketu在2宫：钱不是你的执念，越放下越稳；木星（吉）照2宫：事业扩张保护你的财；土星（凶）照2宫：存钱慢而稳，责任压财。2宫28平稳：财富正常，路径是"事业+专业"。</p>
+<h2>3宫 射手座（沟通/勇气/兄弟）SAV=27</h2>
+<p>3宫主木星入旺落10宫：你的表达和勇气长在事业里——越有事业越敢说；三光（日月水）从9宫照3宫：你的表达带"教育、远方"色彩，适合说理、讲课、传播。3宫27平稳：表达有底，但需要"见过世面"才敢开口。</p>
+<h2>4宫 巨蟹座（家庭/教育/不动产/内心根基）SAV=28</h2>
+<p>4宫主土星（AK）落8宫（至友）：家庭责任在"深水区"——家里的事容易让你想深、扛重；火星和木星都照4宫（吉凶并存）：家里有行动力和扩张力的支持，也有拧劲和冲突。D4交叉：土星D4自庙2宫（家底稳）、木星D4入旺7宫、月亮D4落12宫（定居偏异地）——家的底子好，但家会跟着"远方"走。</p>
+<h2>5宫 狮子座（创造力/恋爱/子女）SAV=27</h2>
+<p>5宫主土星（AK）落8宫：创造、恋爱、孩子带"深度回炉"——作品要磨、感情要深、孩子议题晚；火星照5宫（落陷补救）：创造时有行动力但容易急；金星（命主）照5宫：你的创造带魅力。5宫27平稳：创造是"慢工细活"型。</p>
+<h2>6宫 处女座（竞争/疾病/服务）SAV=33</h2>
+<p>6宫SAV=33溢出：你的竞争力和健康恢复力硬件很好——越有对手越强，身体恢复快；6宫主木星入旺落10宫：竞争靠"专业+事业"赢。健康按古籍：火星落陷（10宫）+月亮双子——炎症、神经、睡眠；6宫33提示你"扛病能力强但别硬扛"。</p>
+</div>
+<div class="section">
+  <div class="section-header">
+    <div class="section-number">Section 09</div>
+    <h2>第四部分B：宫位诊断（7-12宫）</h2>
+  </div>
+  <h1>Step 3：宫位诊断（7-12宫）</h1>
+<h2>7宫 白羊座（婚姻/合伙/他人）SAV=37</h2>
+<p>7宫SAV=37全盘溢出：婚姻和合伙的硬件资源顶级！7宫主火星落10宫（落陷强力补救）：婚姻和事业深度绑定——另一半大概率是"事业型、同行或工作中认识"；火星落陷提示关系里容易"急、硬、翻旧账"，但补救让它能修。DK=木星（入旺落10宫）：配偶能量"智慧、扩张、有事业心"。</p>
+<p>D9交叉：DK木星D9 Vargottama入旺（8宫）、D9-L7=水星@H2——婚姻深层有"扩张+财务"绑定；UL射手3宫：伴侣来源偏"学习、远方、沟通"场景。这是符号推演，具体是谁你自己认；主形态"聪明、有事业心、教育背景"。</p>
+<h2>8宫 金牛座（变化/危机/遗产）SAV=28</h2>
+<p>8宫主金星落11宫（中），租客土星（AK）+Rahu，Ketu照8宫。8宫是"深水区"：土星AK在这里让危机处理、研究、资源整合成为你的底层能力；Rahu在这里放大"深层野心"。8宫28平稳：突变类事件中等，不算高危；你的强项是"从深水里爬起来"。</p>
+<h2>9宫 双子座（运气/导师/远方）SAV=23</h2>
+<p>9宫三光汇聚（日月水）+9宫主水星入庙自归：这是全盘主题宫——教育、远方、导师、传播全在这；9宫SAV23偏紧：好运需要主动追，不会自动砸头；但太阳180%（AmK）在这里，你追学历和远方就是追好运。Dharma-Karma成立：事业与使命绑定。</p>
+<h2>10宫 巨蟹座（事业/地位/成就）SAV=26</h2>
+<p>10宫主月亮落9宫（中），租客火星（落陷补救）+木星（入旺！），土星照10宫。事业宫坐入旺木星（Hamsa）——这是全盘最值钱的配置：事业靠"扩张、教育、导师"做大；火星（L2/L7）落陷补救在这里：财富和婚姻都进事业，但带拧劲；土星照10：事业责任重、名分慢。10宫SAV26平稳：硬件不差，缺的是"慢火候"。</p>
+<h2>11宫 狮子座（收入/社交/愿望）SAV=33</h2>
+<p>11宫SAV=33溢出：收入和人脉硬件很好；11宫主太阳180%落9宫：收入靠"学历、远方、作品"打开——你越读书越值钱；金星（命主）落11宫：你的圈子就是你的舞台。11宫33：收入上限高，兑现走"教育/传播"路线。</p>
+<h2>12宫 水瓶座（损耗/海外/灵性）SAV=19</h2>
+<p>12宫SAV=19低档：按凶宫防火墙规则，灾祸类事件频率偏低（贼进空屋）；正面义项（海外、灵性、幕后）资源偏紧，需要经营。12宫主水星落9宫（入庙）：你的"海外/灵性"通道借教育打开——出国读书、跨文化是正解。</p>
+<h2>Badhaka 障碍星审计</h2>
+<p>上升天秤（活动星座）→ Badhaka宫=第11宫，Badhakesh=太阳（落9宫）。障碍来源标记：收入、人脉领域的"莫名卡顿"，多半绕不开"学历和身份"——你圈子进不去的关卡常是"资格不够"；太阳当值的土星-太阳小运（2026.8-2027.7）既是你教育窗口，也可能遇"资格卡点"，属好事多磨。</p>
+<h2>Maraka 审计（仅健康语境）</h2>
+<p>2宫主+7宫主同为火星，是Maraka星；仅健康议题启用，当前不展开。</p>
+<h2>Sade Sati</h2>
+<p>未激活（月亮双子，土星过运双鱼非Sade Sati区间）；过运土星2026年落她的第6宫（竞争/服务）：工作压力和健康维护期；过运木星正落她的第10宫（巨蟹）：事业宫被点亮，适合推进学历和职业身份。</p>
+</div>
+<div class="section">
+  <div class="section-header">
+    <div class="section-number">Section 10</div>
+    <h2>第五部分：人生架构总结</h2>
+  </div>
+  <h1>Step 4：十大板块（1-5）</h1>
+<h2>板块1：人格核心——你是谁</h2>
+<p>天秤上升+命主金星落11宫：你给别人的第一印象是优雅、讲理、在乎关系，而你自己知道这是真的——你的自我价值确实绑在"人脉和被看见"上。三光聚9宫+太阳180%：你的内核其实是"学者型"——靠学习、远方和见识立身；火星154%落陷补救：你行动力很强但容易急。表里一致：外面是讲理的天秤，里面是较劲的学霸。</p>
+<h2>板块2：财富潜力——钱从哪来</h2>
+<p>11宫SAV=33溢出+11宫主太阳180%落9宫：收入上限高，走"学历+远方+作品"路线；2宫28平稳，2宫主火星落10宫（落陷补救）：财在事业里挣，但带拧劲。存钱：土星照2宫，慢而能存；Ketu在2宫，越放下对钱的执念越稳。关键期：2035-2052水星大运（表达+远方全面兑现）、2059-2079金星大运（人脉变现）。</p>
+<h2>板块3：事业方向——适合做什么</h2>
+<p>10宫坐入旺木星（Hamsa）+三光聚9宫（Dharma-Karma成立）：事业主线是"教育、传播、咨询、研究"；D10水星入旺10宫：专业表达是你的核心能力；AmK太阳180%落9宫：学历和远方是你的事业杠杆。时间：当前土星大运（2016-2035）是责任建设期，2035-2052水星大运是事业黄金期。过运木星2026年正落她10宫：现在适合推进学历和职业身份。</p>
+<h2>板块4：感情/婚姻——何时遇到对的人</h2>
+<p>7宫SAV=37溢出（婚姻硬件顶级）+7宫主火星落10宫（落陷补救）：婚姻与事业绑定，另一半大概率是"事业型、同行或工作中认识"；DK木星入旺落10宫：配偶聪明、有事业心、能撑大场面。D9木星Vargottama入旺：婚姻深层有扩张力。窗口：土星大运中后段（2027-2035）和2035年水星大运开局是关系落地背景；晚婚更稳。主形态"教育背景、事业型"。</p>
+<h2>板块5：健康提醒——注意什么</h2>
+<p>火星落陷（10宫）+月亮双子：炎症、神经紧张、睡眠是弱项；6宫SAV=33说明恢复力强，但别硬扛。预防：规律作息，少熬夜；你的事业型人格容易"越急越乱"，情绪上头时先停十分钟；家里的事少往深里扛（土星AK8宫），是你最大的养生。</p>
+</div>
+<div class="section">
+  <div class="section-header">
+    <div class="section-number">Section 11</div>
+    <h2>第五部分（续）：人生架构总结</h2>
+  </div>
+  <h1>Step 4：十大板块（6-10）</h1>
+<h2>板块6：教育/学习——适合学什么</h2>
+<p>三光聚9宫+水星入庙+AmK太阳180%落9宫：教育是你的绝对主赛道，读研、出国、跨文化全部强烈支持。学习风格：双子月亮+水星入庙——学得快、爱交流、适合"输出倒逼输入"（讲课、写作、翻译）。方向：教育、传播、研究、咨询、跨文化；当前土星-太阳小运（2026.8-2027.7）就是教育窗口。</p>
+<h2>板块7：家庭/居住——安居乐业</h2>
+<p>土星AK落8宫：家庭责任在"深水区"，家里的事容易让你想深、扛重；D4土星自庙2宫（家底稳）、月亮12宫（定居偏异地）——家的底子好，但家会跟着"远方"走。安家窗口：土星大运后段（2027-2035）和2035年后水星大运（表达/远方）是候选期。</p>
+<h2>板块8：社交/声誉——别人怎么看你</h2>
+<p>AL落双子第9宫：世人眼里的你是"聪明、有学问、能说、见过世面"的人；名声来自学历、作品和远见，不来自应酬。11宫SAV=33溢出：你的圈子资源好，但要靠"专业身份"进圈。Ketu在2宫：你不适合炫富，越低调越稳。</p>
+<h2>板块9：灵性/成长——灵魂课题</h2>
+<p>土星是你灵魂指示星（AK），落8宫：你这辈子的课题是"在深水里稳住"——研究、危机、资源、家庭责任都是你的道场；木星入旺10宫：你的成长路径是"把扩张做成事业"。三光聚9宫：远方和信仰是你充电的地方——越出去，越知道自己是谁。</p>
+<h2>板块10：赛道优势地图——你的先天加持在哪里</h2>
+<p>有加持的赛道：
+- 教育/远方：三光聚9宫+AmK太阳180%——人生最强主场
+- 事业扩张：木星入旺10宫（Hamsa成立）——事业做大做强
+- 婚姻硬件：7宫SAV=37溢出——关系承载力顶级
+- 收入上限：11宫SAV=33溢出——教育/传播变现</p>
+<p>需要后天经营的赛道：财富存量（2宫28平稳）和"表达落地"（水星入庙但9宫SAV23偏紧）——学历和作品都要主动晒；火星落陷（强力补救）提醒"急则翻车"。</p>
+<p>财富路径：教育+远方+作品型（11宫主太阳落9宫），2035年后水星大运集中兑现。</p>
+<p>关键时间表：</p>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>窗口</th>
+<th>主题</th>
+<th>系统确认</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026.8-2027.7</td>
+<td>土星-太阳（当前）</td>
+<td>教育/远方/身份窗口</td>
+<td>单系统（Chara 2024进3宫=表达背景）</td>
+</tr>
+<tr>
+<td>2027-2035</td>
+<td>土星大运后段</td>
+<td>事业责任落地/关系候选</td>
+<td>单系统</td>
+</tr>
+<tr>
+<td>2035-2052</td>
+<td>水星大运</td>
+<td>表达/远方/事业黄金期</td>
+<td>背景趋势</td>
+</tr>
+<tr>
+<td>2052-2059</td>
+<td>Ketu大运</td>
+<td>财务/关系断舍离</td>
+<td>背景趋势</td>
+</tr>
+<tr>
+<td>2059-2079</td>
+<td>金星大运</td>
+<td>人脉/收入/魅力兑现</td>
+<td>背景趋势</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="section">
+  <div class="section-header">
+    <div class="section-number">Section 12</div>
+    <h2>附录：技术附录</h2>
+  </div>
+  <h1>技术附录</h1>
+<h2>P1-P12 参数全表</h2>
+<table>
+<thead>
+<tr>
+<th>行星</th>
+<th>P1角色</th>
+<th>P2健康</th>
+<th>P4资源SAV</th>
+<th>P5路况</th>
+<th>P6出口SAV</th>
+<th>P7尊贵</th>
+<th>P9力量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sun</td>
+<td>Growth-Hacker(L11)</td>
+<td>成熟期</td>
+<td>11宫33</td>
+<td>9宫</td>
+<td>9宫23</td>
+<td>敌方</td>
+<td>180.4%</td>
+</tr>
+<tr>
+<td>Moon</td>
+<td>Trader(L10)</td>
+<td>盈月、成熟期</td>
+<td>10宫26</td>
+<td>9宫</td>
+<td>9宫23</td>
+<td>中性</td>
+<td>111.0%</td>
+</tr>
+<tr>
+<td>Mars</td>
+<td>Trader(L2/L7)</td>
+<td>落陷(强力补救)、婴儿期</td>
+<td>2宫28/7宫37</td>
+<td>10宫</td>
+<td>10宫26</td>
+<td>落陷</td>
+<td>154.4%</td>
+</tr>
+<tr>
+<td>Mercury</td>
+<td>Destroyer(L9/L12)</td>
+<td>入庙、少年期</td>
+<td>9宫23/12宫19</td>
+<td>9宫</td>
+<td>9宫23</td>
+<td>入庙</td>
+<td>112.9%</td>
+</tr>
+<tr>
+<td>Jupiter</td>
+<td>Growth-Hacker(L3/L6)</td>
+<td>入旺、婴儿期</td>
+<td>3宫27/6宫33</td>
+<td>10宫</td>
+<td>10宫26</td>
+<td>入旺</td>
+<td>132.8%</td>
+</tr>
+<tr>
+<td>Venus</td>
+<td>Core-Driver(L1/L8)</td>
+<td>婴儿期</td>
+<td>1宫28/8宫28</td>
+<td>11宫</td>
+<td>11宫33</td>
+<td>中性</td>
+<td>108.4%</td>
+</tr>
+<tr>
+<td>Saturn</td>
+<td>Yogakaraka(L4/L5)</td>
+<td>AK、成熟期</td>
+<td>4宫28/5宫27</td>
+<td>8宫</td>
+<td>8宫28</td>
+<td>至友</td>
+<td>102.0%</td>
+</tr>
+<tr>
+<td>Rahu</td>
+<td>—（节点）</td>
+<td>定位星Venus中</td>
+<td>—</td>
+<td>8宫</td>
+<td>8宫28</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Ketu</td>
+<td>—（节点）</td>
+<td>定位星Mars强(落陷)</td>
+<td>—</td>
+<td>2宫</td>
+<td>2宫28</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2>分盘数据速览</h2>
+<h3>D9（Lagna 射手座，✅稳定）</h3>
+<ul>
+<li>Jupiter Vargottama入旺（巨蟹8宫，DK）；Venus 自庙（金牛6宫）</li>
+<li>Mars 友方（狮子9宫）；Saturn 友方（处女10宫）；Sun 敌方（金牛6宫）</li>
+<li>D9-L1=Jupiter@H8；D9-L7=Mercury@H2；Pushkara：Sun、Jupiter</li>
+</ul>
+<h3>D10（Lagna 射手座）</h3>
+<ul>
+<li>Mercury 入旺（处女10宫=D10-L10）；Venus 落陷（处女10宫）</li>
+<li>Saturn 入旺（天秤11宫）；Mars 自庙（白羊5宫）；Jupiter 自庙（双鱼4宫）</li>
+</ul>
+<h3>D4（Lagna 摩羯座）</h3>
+<ul>
+<li>Saturn 自庙（水瓶2宫）；Mercury 入旺（处女9宫）；Jupiter 入旺（巨蟹7宫）</li>
+<li>Mars 落陷（巨蟹7宫）；Moon 落12宫（定居偏异地）；Rahu 落11宫</li>
+</ul>
+<h3>D5（Lagna 水瓶座）</h3>
+<ul>
+<li>Mercury 落命宫（中）；Saturn 敌（天蝎10宫）；Jupiter 敌（金牛4宫）</li>
+<li>Rahu/Ketu 同落12宫（学习幕后重组）</li>
+</ul>
+<h2>校验报告</h2>
+<p>structured_data_2002.md 校验13项全部通过（SAV=337等）；D1/D9/D10/D4/D5 ±1分钟全部稳定。出生地坐标按孝义市城区约111.78°E/37.14°N，未精确到镇；出生时间精确到分钟。</p>
+<h2>Dasha审计时间线</h2>
+<p>当前大运：土星（2016-08-05~2035-08-05，AK+Yogakaraka），小运土星-太阳（2026-08-05~2027-07-18），PD土星-太阳-太阳（2026-08-05~2026-08-22，即今天）。</p>
+<h3>正文引用的窗口</h3>
+<table>
+<thead>
+<tr>
+<th>窗口</th>
+<th>期间</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>土星-太阳</td>
+<td>2026-08-05~2027-07-18</td>
+<td>教育/远方/身份窗口（当前）</td>
+</tr>
+<tr>
+<td>土星大运后段</td>
+<td>2027-2035</td>
+<td>事业责任落地/关系候选</td>
+</tr>
+<tr>
+<td>水星大运</td>
+<td>2035-08-05~2052-08-05</td>
+<td>表达/远方/事业黄金期</td>
+</tr>
+<tr>
+<td>Ketu大运</td>
+<td>2052-08-05~2059-08-05</td>
+<td>财务/关系断舍离</td>
+</tr>
+<tr>
+<td>金星大运</td>
+<td>2059-08-05~2079-08-05</td>
+<td>人脉/收入/魅力兑现</td>
+</tr>
+</tbody>
+</table>
+<h3>Chara Dasha 交叉</h3>
+<ul>
+<li>当前：射手（2024-07-09~2031-07-10）= 从上升数第3宫（表达/勇气）——背景</li>
+<li>2031-2038：摩羯（第4宫，家宅）；2038-2046：水瓶（第5宫，创造/孩子）</li>
+</ul>
+<h2>过运备注（2026年8月20日提取）</h2>
+<ul>
+<li>Saturn过运双鱼：第6宫（竞争/服务压力期）</li>
+<li>Jupiter过运巨蟹：第10宫（事业宫点亮，推进学历/身份）</li>
+<li>Rahu过运水瓶：第5宫；Ketu过运狮子：第11宫</li>
+<li>Sade Sati：未激活</li>
+<li>双过运激活宫位：第6宫</li>
+</ul>
+<h2>可信度结算</h2>
+<ol>
+<li>计算可信度：高（13项校验全过，分盘全稳定）</li>
+<li>结构解释可信度：高（D1/D9/D10/D4/D5收敛于"教育+专业+扩张"主线）</li>
+<li>事件形态可信度：中（MD×AD层，仅当前PD引用）</li>
+<li>时间分辨率：AD级</li>
+<li>外部验证状态：未验证；出生地未精确到镇</li>
+</ol>
+</div><div class="footer-note">
+  本报告基于传统吠陀占星方法（Parashari Jyotish | KN Rao School）。<br>
+  每项结论均有量化行星指标支撑。仅供自我反思与战略思考参考。<br>
+  &copy; Data-Driven Vedic Astrology</div></body></html>
